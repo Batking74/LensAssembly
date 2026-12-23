@@ -1,7 +1,7 @@
 {
     "$schema": "node_modules/wrangler/config-schema.json",
     // Worker name
-    "name": "LensAssembly-frontend",
+    "name": "lensassembly-frontend",
     // Update this occasionally
     "compatibility_date": "2026-07-08",
     // Enable Node.js compatibility
