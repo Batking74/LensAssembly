@@ -1,0 +1,20 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    // Worker name
+    "name": "LensAssembly-frontend",
+    // Update this occasionally
+    "compatibility_date": "2026-07-08",
+    // Enable Node.js compatibility
+    "compatibility_flags": [
+        "nodejs_compat"
+    ],
+    // Optional but useful
+    "observability": {
+        "enabled": true
+    },
+    // Serve your Vite build
+    "assets": {
+        "directory": "./dist",
+        "not_found_handling": "single-page-application"
+    }
+}

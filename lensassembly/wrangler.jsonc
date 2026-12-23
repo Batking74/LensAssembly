@@ -1,0 +1,16 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "lensassembly",
+	"main": "src/index.js",
+	"compatibility_date": "2026-12-20",
+	"r2_buckets": [
+		{
+			"binding": "MY_R2_BUCKET",
+			"bucket_name": "central-nexus-vault",
+			"preview_bucket_name": "central-nexus-vault-preview"
+		}
+	],
+	"observability": {
+		"enabled": true,
+	}
+}
