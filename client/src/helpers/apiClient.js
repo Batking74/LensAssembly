@@ -8,7 +8,7 @@ export const getLatestBackup = async () => {
 
 // Fetch from CNV in Production, Fetch from local backend in dev
 export const getImages = async (key) => {
-    const res = await fetch(`${cmsDomainURL}/api/images/${key}`, {
+    const res = await fetch(`${domainUrl}/api/images/${key}`, {
         headers: {
             Authorization: `Bearer ${devToken}`
         },
