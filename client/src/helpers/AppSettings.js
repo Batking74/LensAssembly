@@ -9,7 +9,7 @@ export const APP_NAME = 'LensAssembly';
 // Dynamic Domain for dev and production environments
 export let cmsDomainURL = location.hostname === 'localhost' ? 'http://127.0.0.1:8787' : 'https://central-nexus-vault-backend.nazirknuckles.workers.dev';
 
-export let domainUrl = location.hostname === 'localhost' ? 'http://127.0.0.1:8788' : 'https://lensassembly-frontend.nazirknuckles.workers.dev';
+export let domainUrl = location.hostname === 'localhost' ? 'http://127.0.0.1:8788' : 'https://lensassembly-backend.nazirknuckles.workers.dev';
 
 export const devToken = ''
 
